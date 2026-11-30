@@ -88,17 +88,6 @@
     "generated_at": "2026-10-21T13:40:23.326474+00:00"
   },
   {
-    "prediction_key": "fd33c09c84ab4c2fe6955d59f8dc5dd2",
-    "game_id": "fd33c09c84ab4c2fe6955d59f8dc5dd2",
-    "commence_time": "2026-10-22T00:10:00Z",
-    "home_team": "New Orleans Pelicans",
-    "away_team": "Indiana Pacers",
-    "moneyline_pick": "Indiana Pacers ML",
-    "total_pick": "Under",
-    "total_line": 239.5,
-    "generated_at": "2026-10-21T13:40:23.326474+00:00"
-  },
-  {
     "prediction_key": "e6769c813dd625b622df94c14a562ce2",
     "game_id": "e6769c813dd625b622df94c14a562ce2",
     "commence_time": "2026-10-22T00:10:00Z",
@@ -107,6 +96,17 @@
     "moneyline_pick": "Utah Jazz ML",
     "total_pick": "Over",
     "total_line": 242.5,
+    "generated_at": "2026-10-21T13:40:23.326474+00:00"
+  },
+  {
+    "prediction_key": "fd33c09c84ab4c2fe6955d59f8dc5dd2",
+    "game_id": "fd33c09c84ab4c2fe6955d59f8dc5dd2",
+    "commence_time": "2026-10-22T00:10:00Z",
+    "home_team": "New Orleans Pelicans",
+    "away_team": "Indiana Pacers",
+    "moneyline_pick": "Indiana Pacers ML",
+    "total_pick": "Under",
+    "total_line": 239.5,
     "generated_at": "2026-10-21T13:40:23.326474+00:00"
   },
   {
@@ -187,36 +187,14 @@
     "generated_at": "2026-10-23T12:42:15.398753+00:00"
   },
   {
-    "prediction_key": "fd0625e5807950edc0d2d31772639859",
-    "game_id": "fd0625e5807950edc0d2d31772639859",
+    "prediction_key": "d36eac2ef6bf2d6c0af0073612f6193d",
+    "game_id": "d36eac2ef6bf2d6c0af0073612f6193d",
     "commence_time": "2026-10-23T23:10:00Z",
-    "home_team": "Charlotte Hornets",
-    "away_team": "Atlanta Hawks",
-    "moneyline_pick": "Charlotte Hornets ML",
-    "total_pick": "Under",
-    "total_line": 226.5,
-    "generated_at": "2026-10-23T12:42:15.398753+00:00"
-  },
-  {
-    "prediction_key": "7763ba1c6e1e163be38cbe1b880d4cd9",
-    "game_id": "7763ba1c6e1e163be38cbe1b880d4cd9",
-    "commence_time": "2026-10-23T23:10:00Z",
-    "home_team": "Orlando Magic",
-    "away_team": "Minnesota Timberwolves",
-    "moneyline_pick": "Orlando Magic ML",
-    "total_pick": "Under",
-    "total_line": 235.5,
-    "generated_at": "2026-10-23T12:42:15.398753+00:00"
-  },
-  {
-    "prediction_key": "8540b2b24fe0b2042a07c8c20452aead",
-    "game_id": "8540b2b24fe0b2042a07c8c20452aead",
-    "commence_time": "2026-10-23T23:10:00Z",
-    "home_team": "Washington Wizards",
-    "away_team": "Toronto Raptors",
-    "moneyline_pick": "Toronto Raptors ML",
-    "total_pick": "Under",
-    "total_line": 235.5,
+    "home_team": "Indiana Pacers",
+    "away_team": "Dallas Mavericks",
+    "moneyline_pick": "Dallas Mavericks ML",
+    "total_pick": "Over",
+    "total_line": 238.5,
     "generated_at": "2026-10-23T12:42:15.398753+00:00"
   },
   {
@@ -231,14 +209,36 @@
     "generated_at": "2026-10-23T12:42:15.398753+00:00"
   },
   {
-    "prediction_key": "d36eac2ef6bf2d6c0af0073612f6193d",
-    "game_id": "d36eac2ef6bf2d6c0af0073612f6193d",
+    "prediction_key": "7763ba1c6e1e163be38cbe1b880d4cd9",
+    "game_id": "7763ba1c6e1e163be38cbe1b880d4cd9",
     "commence_time": "2026-10-23T23:10:00Z",
-    "home_team": "Indiana Pacers",
-    "away_team": "Dallas Mavericks",
-    "moneyline_pick": "Dallas Mavericks ML",
-    "total_pick": "Over",
-    "total_line": 238.5,
+    "home_team": "Orlando Magic",
+    "away_team": "Minnesota Timberwolves",
+    "moneyline_pick": "Orlando Magic ML",
+    "total_pick": "Under",
+    "total_line": 235.5,
+    "generated_at": "2026-10-23T12:42:15.398753+00:00"
+  },
+  {
+    "prediction_key": "fd0625e5807950edc0d2d31772639859",
+    "game_id": "fd0625e5807950edc0d2d31772639859",
+    "commence_time": "2026-10-23T23:10:00Z",
+    "home_team": "Charlotte Hornets",
+    "away_team": "Atlanta Hawks",
+    "moneyline_pick": "Charlotte Hornets ML",
+    "total_pick": "Under",
+    "total_line": 226.5,
+    "generated_at": "2026-10-23T12:42:15.398753+00:00"
+  },
+  {
+    "prediction_key": "8540b2b24fe0b2042a07c8c20452aead",
+    "game_id": "8540b2b24fe0b2042a07c8c20452aead",
+    "commence_time": "2026-10-23T23:10:00Z",
+    "home_team": "Washington Wizards",
+    "away_team": "Toronto Raptors",
+    "moneyline_pick": "Toronto Raptors ML",
+    "total_pick": "Under",
+    "total_line": 235.5,
     "generated_at": "2026-10-23T12:42:15.398753+00:00"
   },
   {
@@ -517,17 +517,6 @@
     "generated_at": "2026-10-26T12:46:03.781556+00:00"
   },
   {
-    "prediction_key": "a423c3941aa43179ca93caf6b689a0ce",
-    "game_id": "a423c3941aa43179ca93caf6b689a0ce",
-    "commence_time": "2026-10-27T00:10:00Z",
-    "home_team": "Milwaukee Bucks",
-    "away_team": "Indiana Pacers",
-    "moneyline_pick": "Milwaukee Bucks ML",
-    "total_pick": "Under",
-    "total_line": 239.5,
-    "generated_at": "2026-10-26T12:46:03.781556+00:00"
-  },
-  {
     "prediction_key": "90620ab57facf54f629af8beec468e54",
     "game_id": "90620ab57facf54f629af8beec468e54",
     "commence_time": "2026-10-27T00:10:00Z",
@@ -536,6 +525,17 @@
     "moneyline_pick": "Oklahoma City Thunder ML",
     "total_pick": "Over",
     "total_line": 218.5,
+    "generated_at": "2026-10-26T12:46:03.781556+00:00"
+  },
+  {
+    "prediction_key": "a423c3941aa43179ca93caf6b689a0ce",
+    "game_id": "a423c3941aa43179ca93caf6b689a0ce",
+    "commence_time": "2026-10-27T00:10:00Z",
+    "home_team": "Milwaukee Bucks",
+    "away_team": "Indiana Pacers",
+    "moneyline_pick": "Milwaukee Bucks ML",
+    "total_pick": "Under",
+    "total_line": 239.5,
     "generated_at": "2026-10-26T12:46:03.781556+00:00"
   },
   {
@@ -616,25 +616,14 @@
     "generated_at": "2026-10-27T12:57:04.320209+00:00"
   },
   {
-    "prediction_key": "5997ee5c9fbdc53f9c86732b02f58158",
-    "game_id": "5997ee5c9fbdc53f9c86732b02f58158",
+    "prediction_key": "7f5287957f506fbf705e198215fa952b",
+    "game_id": "7f5287957f506fbf705e198215fa952b",
     "commence_time": "2026-10-28T23:10:00Z",
-    "home_team": "Indiana Pacers",
-    "away_team": "Philadelphia 76ers",
-    "moneyline_pick": "Indiana Pacers ML",
-    "total_pick": "Under",
-    "total_line": 237.5,
-    "generated_at": "2026-10-28T12:56:15.269654+00:00"
-  },
-  {
-    "prediction_key": "cc7f8bc2a4554b89f2a35abad3a633ef",
-    "game_id": "cc7f8bc2a4554b89f2a35abad3a633ef",
-    "commence_time": "2026-10-28T23:10:00Z",
-    "home_team": "Atlanta Hawks",
-    "away_team": "Miami Heat",
-    "moneyline_pick": "Miami Heat ML",
-    "total_pick": "Under",
-    "total_line": 240.5,
+    "home_team": "Detroit Pistons",
+    "away_team": "Charlotte Hornets",
+    "moneyline_pick": "Charlotte Hornets ML",
+    "total_pick": "Over",
+    "total_line": 214.5,
     "generated_at": "2026-10-28T12:56:15.269654+00:00"
   },
   {
@@ -649,14 +638,25 @@
     "generated_at": "2026-10-28T12:56:15.269654+00:00"
   },
   {
-    "prediction_key": "7f5287957f506fbf705e198215fa952b",
-    "game_id": "7f5287957f506fbf705e198215fa952b",
+    "prediction_key": "cc7f8bc2a4554b89f2a35abad3a633ef",
+    "game_id": "cc7f8bc2a4554b89f2a35abad3a633ef",
     "commence_time": "2026-10-28T23:10:00Z",
-    "home_team": "Detroit Pistons",
-    "away_team": "Charlotte Hornets",
-    "moneyline_pick": "Charlotte Hornets ML",
-    "total_pick": "Over",
-    "total_line": 214.5,
+    "home_team": "Atlanta Hawks",
+    "away_team": "Miami Heat",
+    "moneyline_pick": "Miami Heat ML",
+    "total_pick": "Under",
+    "total_line": 240.5,
+    "generated_at": "2026-10-28T12:56:15.269654+00:00"
+  },
+  {
+    "prediction_key": "5997ee5c9fbdc53f9c86732b02f58158",
+    "game_id": "5997ee5c9fbdc53f9c86732b02f58158",
+    "commence_time": "2026-10-28T23:10:00Z",
+    "home_team": "Indiana Pacers",
+    "away_team": "Philadelphia 76ers",
+    "moneyline_pick": "Indiana Pacers ML",
+    "total_pick": "Under",
+    "total_line": 237.5,
     "generated_at": "2026-10-28T12:56:15.269654+00:00"
   },
   {
@@ -836,6 +836,17 @@
     "generated_at": "2026-10-30T13:34:57.379152+00:00"
   },
   {
+    "prediction_key": "cac1461f5983a88fac612685395aa897",
+    "game_id": "cac1461f5983a88fac612685395aa897",
+    "commence_time": "2026-10-31T00:10:00Z",
+    "home_team": "Minnesota Timberwolves",
+    "away_team": "Los Angeles Clippers",
+    "moneyline_pick": "Los Angeles Clippers ML",
+    "total_pick": "Over",
+    "total_line": 222.5,
+    "generated_at": "2026-10-30T13:34:57.379152+00:00"
+  },
+  {
     "prediction_key": "b9778d0e3a26167eb49901dcae7eeb98",
     "game_id": "b9778d0e3a26167eb49901dcae7eeb98",
     "commence_time": "2026-10-31T00:10:00Z",
@@ -855,17 +866,6 @@
     "moneyline_pick": "Indiana Pacers ML",
     "total_pick": "Under",
     "total_line": 236.5,
-    "generated_at": "2026-10-30T13:34:57.379152+00:00"
-  },
-  {
-    "prediction_key": "cac1461f5983a88fac612685395aa897",
-    "game_id": "cac1461f5983a88fac612685395aa897",
-    "commence_time": "2026-10-31T00:10:00Z",
-    "home_team": "Minnesota Timberwolves",
-    "away_team": "Los Angeles Clippers",
-    "moneyline_pick": "Los Angeles Clippers ML",
-    "total_pick": "Over",
-    "total_line": 222.5,
     "generated_at": "2026-10-30T13:34:57.379152+00:00"
   },
   {
@@ -924,17 +924,6 @@
     "generated_at": "2026-10-31T13:44:55.017020+00:00"
   },
   {
-    "prediction_key": "863ae1092be42c6b563b2c4f099a3eb3",
-    "game_id": "863ae1092be42c6b563b2c4f099a3eb3",
-    "commence_time": "2026-11-01T00:10:00Z",
-    "home_team": "Memphis Grizzlies",
-    "away_team": "Sacramento Kings",
-    "moneyline_pick": "Sacramento Kings ML",
-    "total_pick": "Over",
-    "total_line": 232.5,
-    "generated_at": "2026-10-31T13:44:55.017020+00:00"
-  },
-  {
     "prediction_key": "6d7e1e0af6d568f4435d35a1763a3622",
     "game_id": "6d7e1e0af6d568f4435d35a1763a3622",
     "commence_time": "2026-11-01T00:10:00Z",
@@ -954,6 +943,17 @@
     "moneyline_pick": "Minnesota Timberwolves ML",
     "total_pick": "Over",
     "total_line": 226.5,
+    "generated_at": "2026-10-31T13:44:55.017020+00:00"
+  },
+  {
+    "prediction_key": "863ae1092be42c6b563b2c4f099a3eb3",
+    "game_id": "863ae1092be42c6b563b2c4f099a3eb3",
+    "commence_time": "2026-11-01T00:10:00Z",
+    "home_team": "Memphis Grizzlies",
+    "away_team": "Sacramento Kings",
+    "moneyline_pick": "Sacramento Kings ML",
+    "total_pick": "Over",
+    "total_line": 232.5,
     "generated_at": "2026-10-31T13:44:55.017020+00:00"
   },
   {
@@ -1023,25 +1023,14 @@
     "generated_at": "2026-11-02T13:33:22.127787+00:00"
   },
   {
-    "prediction_key": "fdf913d713fd5851d418c59872bdf265",
-    "game_id": "fdf913d713fd5851d418c59872bdf265",
+    "prediction_key": "6acd74a2d987fa101c79eaf378fd5891",
+    "game_id": "6acd74a2d987fa101c79eaf378fd5891",
     "commence_time": "2026-11-03T00:40:00Z",
-    "home_team": "Charlotte Hornets",
-    "away_team": "Detroit Pistons",
-    "moneyline_pick": "Charlotte Hornets ML",
+    "home_team": "Orlando Magic",
+    "away_team": "Washington Wizards",
+    "moneyline_pick": "Orlando Magic ML",
     "total_pick": "Over",
-    "total_line": 210.5,
-    "generated_at": "2026-11-02T13:33:22.127787+00:00"
-  },
-  {
-    "prediction_key": "0a808d8f7afab3c0e249ca284c470806",
-    "game_id": "0a808d8f7afab3c0e249ca284c470806",
-    "commence_time": "2026-11-03T00:40:00Z",
-    "home_team": "Philadelphia 76ers",
-    "away_team": "Chicago Bulls",
-    "moneyline_pick": "Philadelphia 76ers ML",
-    "total_pick": "Under",
-    "total_line": 239.5,
+    "total_line": 225.5,
     "generated_at": "2026-11-02T13:33:22.127787+00:00"
   },
   {
@@ -1067,14 +1056,25 @@
     "generated_at": "2026-11-02T13:33:22.127787+00:00"
   },
   {
-    "prediction_key": "6acd74a2d987fa101c79eaf378fd5891",
-    "game_id": "6acd74a2d987fa101c79eaf378fd5891",
+    "prediction_key": "fdf913d713fd5851d418c59872bdf265",
+    "game_id": "fdf913d713fd5851d418c59872bdf265",
     "commence_time": "2026-11-03T00:40:00Z",
-    "home_team": "Orlando Magic",
-    "away_team": "Washington Wizards",
-    "moneyline_pick": "Orlando Magic ML",
+    "home_team": "Charlotte Hornets",
+    "away_team": "Detroit Pistons",
+    "moneyline_pick": "Charlotte Hornets ML",
     "total_pick": "Over",
-    "total_line": 225.5,
+    "total_line": 210.5,
+    "generated_at": "2026-11-02T13:33:22.127787+00:00"
+  },
+  {
+    "prediction_key": "0a808d8f7afab3c0e249ca284c470806",
+    "game_id": "0a808d8f7afab3c0e249ca284c470806",
+    "commence_time": "2026-11-03T00:40:00Z",
+    "home_team": "Philadelphia 76ers",
+    "away_team": "Chicago Bulls",
+    "moneyline_pick": "Philadelphia 76ers ML",
+    "total_pick": "Under",
+    "total_line": 239.5,
     "generated_at": "2026-11-02T13:33:22.127787+00:00"
   },
   {
@@ -1144,17 +1144,6 @@
     "generated_at": "2026-11-02T13:33:22.127787+00:00"
   },
   {
-    "prediction_key": "f4e4165c2b9e53531629f6d0ab982b13",
-    "game_id": "f4e4165c2b9e53531629f6d0ab982b13",
-    "commence_time": "2026-11-03T03:10:00Z",
-    "home_team": "Los Angeles Lakers",
-    "away_team": "Miami Heat",
-    "moneyline_pick": "Los Angeles Lakers ML",
-    "total_pick": "Under",
-    "total_line": 237.5,
-    "generated_at": "2026-11-02T13:33:22.127787+00:00"
-  },
-  {
     "prediction_key": "27c333f22603d4eda3b9b6a3888476dc",
     "game_id": "27c333f22603d4eda3b9b6a3888476dc",
     "commence_time": "2026-11-03T03:10:00Z",
@@ -1174,6 +1163,17 @@
     "moneyline_pick": "Toronto Raptors ML",
     "total_pick": "Under",
     "total_line": 220.5,
+    "generated_at": "2026-11-02T13:33:22.127787+00:00"
+  },
+  {
+    "prediction_key": "f4e4165c2b9e53531629f6d0ab982b13",
+    "game_id": "f4e4165c2b9e53531629f6d0ab982b13",
+    "commence_time": "2026-11-03T03:10:00Z",
+    "home_team": "Los Angeles Lakers",
+    "away_team": "Miami Heat",
+    "moneyline_pick": "Los Angeles Lakers ML",
+    "total_pick": "Under",
+    "total_line": 237.5,
     "generated_at": "2026-11-02T13:33:22.127787+00:00"
   },
   {
@@ -1353,17 +1353,6 @@
     "generated_at": "2026-11-05T12:56:36.705384+00:00"
   },
   {
-    "prediction_key": "49daf3d42e20ce4bc70f8a68cf70ce4c",
-    "game_id": "49daf3d42e20ce4bc70f8a68cf70ce4c",
-    "commence_time": "2026-11-07T00:10:00Z",
-    "home_team": "Charlotte Hornets",
-    "away_team": "Boston Celtics",
-    "moneyline_pick": "Charlotte Hornets ML",
-    "total_pick": "Over",
-    "total_line": 207.5,
-    "generated_at": "2026-11-06T14:31:14.357320+00:00"
-  },
-  {
     "prediction_key": "9246c91f746732472c13e94bd8e7be85",
     "game_id": "9246c91f746732472c13e94bd8e7be85",
     "commence_time": "2026-11-07T00:10:00Z",
@@ -1372,6 +1361,17 @@
     "moneyline_pick": "Atlanta Hawks ML",
     "total_pick": "Over",
     "total_line": 228.5,
+    "generated_at": "2026-11-06T14:31:14.357320+00:00"
+  },
+  {
+    "prediction_key": "49daf3d42e20ce4bc70f8a68cf70ce4c",
+    "game_id": "49daf3d42e20ce4bc70f8a68cf70ce4c",
+    "commence_time": "2026-11-07T00:10:00Z",
+    "home_team": "Charlotte Hornets",
+    "away_team": "Boston Celtics",
+    "moneyline_pick": "Charlotte Hornets ML",
+    "total_pick": "Over",
+    "total_line": 207.5,
     "generated_at": "2026-11-06T14:31:14.357320+00:00"
   },
   {
@@ -1430,17 +1430,6 @@
     "generated_at": "2026-11-06T14:31:14.357320+00:00"
   },
   {
-    "prediction_key": "d24eb5492983d6e28be3b96df396fa12",
-    "game_id": "d24eb5492983d6e28be3b96df396fa12",
-    "commence_time": "2026-11-07T03:10:00Z",
-    "home_team": "Sacramento Kings",
-    "away_team": "San Antonio Spurs",
-    "moneyline_pick": "Sacramento Kings ML",
-    "total_pick": "Under",
-    "total_line": 229.5,
-    "generated_at": "2026-11-06T14:31:14.357320+00:00"
-  },
-  {
     "prediction_key": "83d77fe350d56a036fd7a3404e78249a",
     "game_id": "83d77fe350d56a036fd7a3404e78249a",
     "commence_time": "2026-11-07T03:10:00Z",
@@ -1449,6 +1438,17 @@
     "moneyline_pick": "Los Angeles Lakers ML",
     "total_pick": "Under",
     "total_line": 232.5,
+    "generated_at": "2026-11-06T14:31:14.357320+00:00"
+  },
+  {
+    "prediction_key": "d24eb5492983d6e28be3b96df396fa12",
+    "game_id": "d24eb5492983d6e28be3b96df396fa12",
+    "commence_time": "2026-11-07T03:10:00Z",
+    "home_team": "Sacramento Kings",
+    "away_team": "San Antonio Spurs",
+    "moneyline_pick": "Sacramento Kings ML",
+    "total_pick": "Under",
+    "total_line": 229.5,
     "generated_at": "2026-11-06T14:31:14.357320+00:00"
   },
   {
@@ -1793,6 +1793,28 @@
     "generated_at": "2026-11-11T14:24:09.335037+00:00"
   },
   {
+    "prediction_key": "8e0fdbf07b1f288b00ec5b370f6c1e2d",
+    "game_id": "8e0fdbf07b1f288b00ec5b370f6c1e2d",
+    "commence_time": "2026-11-12T01:10:00Z",
+    "home_team": "Chicago Bulls",
+    "away_team": "San Antonio Spurs",
+    "moneyline_pick": "Chicago Bulls ML",
+    "total_pick": "Over",
+    "total_line": 239.5,
+    "generated_at": "2026-11-11T14:24:09.335037+00:00"
+  },
+  {
+    "prediction_key": "21792501482fecfaacd3a4a24776c9e6",
+    "game_id": "21792501482fecfaacd3a4a24776c9e6",
+    "commence_time": "2026-11-12T01:10:00Z",
+    "home_team": "Memphis Grizzlies",
+    "away_team": "Denver Nuggets",
+    "moneyline_pick": "Denver Nuggets ML",
+    "total_pick": "Over",
+    "total_line": 228.5,
+    "generated_at": "2026-11-11T14:24:09.335037+00:00"
+  },
+  {
     "prediction_key": "e6a37eea1dddcbd0384c81237e81f47f",
     "game_id": "e6a37eea1dddcbd0384c81237e81f47f",
     "commence_time": "2026-11-12T01:10:00Z",
@@ -1812,28 +1834,6 @@
     "moneyline_pick": "Milwaukee Bucks ML",
     "total_pick": "Under",
     "total_line": 230.5,
-    "generated_at": "2026-11-11T14:24:09.335037+00:00"
-  },
-  {
-    "prediction_key": "21792501482fecfaacd3a4a24776c9e6",
-    "game_id": "21792501482fecfaacd3a4a24776c9e6",
-    "commence_time": "2026-11-12T01:10:00Z",
-    "home_team": "Memphis Grizzlies",
-    "away_team": "Denver Nuggets",
-    "moneyline_pick": "Denver Nuggets ML",
-    "total_pick": "Over",
-    "total_line": 228.5,
-    "generated_at": "2026-11-11T14:24:09.335037+00:00"
-  },
-  {
-    "prediction_key": "8e0fdbf07b1f288b00ec5b370f6c1e2d",
-    "game_id": "8e0fdbf07b1f288b00ec5b370f6c1e2d",
-    "commence_time": "2026-11-12T01:10:00Z",
-    "home_team": "Chicago Bulls",
-    "away_team": "San Antonio Spurs",
-    "moneyline_pick": "Chicago Bulls ML",
-    "total_pick": "Over",
-    "total_line": 239.5,
     "generated_at": "2026-11-11T14:24:09.335037+00:00"
   },
   {
@@ -1870,17 +1870,6 @@
     "generated_at": "2026-11-11T14:24:09.335037+00:00"
   },
   {
-    "prediction_key": "d5c5ae8d56762b45d1ec4b85337878f3",
-    "game_id": "d5c5ae8d56762b45d1ec4b85337878f3",
-    "commence_time": "2026-11-13T00:10:00Z",
-    "home_team": "Washington Wizards",
-    "away_team": "Detroit Pistons",
-    "moneyline_pick": "Washington Wizards ML",
-    "total_pick": "Over",
-    "total_line": 220.5,
-    "generated_at": "2026-11-12T14:23:34.537449+00:00"
-  },
-  {
     "prediction_key": "a98ff1ab79feb59277d989c656f16144",
     "game_id": "a98ff1ab79feb59277d989c656f16144",
     "commence_time": "2026-11-13T00:10:00Z",
@@ -1889,6 +1878,17 @@
     "moneyline_pick": "Toronto Raptors ML",
     "total_pick": "Over",
     "total_line": 221.5,
+    "generated_at": "2026-11-12T14:23:34.537449+00:00"
+  },
+  {
+    "prediction_key": "d5c5ae8d56762b45d1ec4b85337878f3",
+    "game_id": "d5c5ae8d56762b45d1ec4b85337878f3",
+    "commence_time": "2026-11-13T00:10:00Z",
+    "home_team": "Washington Wizards",
+    "away_team": "Detroit Pistons",
+    "moneyline_pick": "Washington Wizards ML",
+    "total_pick": "Over",
+    "total_line": 220.5,
     "generated_at": "2026-11-12T14:23:34.537449+00:00"
   },
   {
@@ -2112,17 +2112,6 @@
     "generated_at": "2026-11-15T13:45:49.908570+00:00"
   },
   {
-    "prediction_key": "956532b58659658093d93e24e83f5213",
-    "game_id": "956532b58659658093d93e24e83f5213",
-    "commence_time": "2026-11-15T23:10:00Z",
-    "home_team": "Boston Celtics",
-    "away_team": "Dallas Mavericks",
-    "moneyline_pick": "Dallas Mavericks ML",
-    "total_pick": "Over",
-    "total_line": 217.5,
-    "generated_at": "2026-11-15T13:45:49.908570+00:00"
-  },
-  {
     "prediction_key": "78f61a78b70b9d79f38eb7648eac1a08",
     "game_id": "78f61a78b70b9d79f38eb7648eac1a08",
     "commence_time": "2026-11-15T23:10:00Z",
@@ -2131,6 +2120,17 @@
     "moneyline_pick": "New York Knicks ML",
     "total_pick": "Over",
     "total_line": 216.5,
+    "generated_at": "2026-11-15T13:45:49.908570+00:00"
+  },
+  {
+    "prediction_key": "956532b58659658093d93e24e83f5213",
+    "game_id": "956532b58659658093d93e24e83f5213",
+    "commence_time": "2026-11-15T23:10:00Z",
+    "home_team": "Boston Celtics",
+    "away_team": "Dallas Mavericks",
+    "moneyline_pick": "Dallas Mavericks ML",
+    "total_pick": "Over",
+    "total_line": 217.5,
     "generated_at": "2026-11-15T13:45:49.908570+00:00"
   },
   {
@@ -2222,17 +2222,6 @@
     "generated_at": "2026-11-16T17:07:38.645094+00:00"
   },
   {
-    "prediction_key": "b9dd15890ac45468b3e3ec1092f67c18",
-    "game_id": "b9dd15890ac45468b3e3ec1092f67c18",
-    "commence_time": "2026-11-17T01:10:00Z",
-    "home_team": "Minnesota Timberwolves",
-    "away_team": "Portland Trail Blazers",
-    "moneyline_pick": "Minnesota Timberwolves ML",
-    "total_pick": "Over",
-    "total_line": 227.5,
-    "generated_at": "2026-11-16T17:07:38.645094+00:00"
-  },
-  {
     "prediction_key": "77094bf6e4d9bf58f3cb98b6a4fb3b22",
     "game_id": "77094bf6e4d9bf58f3cb98b6a4fb3b22",
     "commence_time": "2026-11-17T01:10:00Z",
@@ -2241,6 +2230,17 @@
     "moneyline_pick": "Golden State Warriors ML",
     "total_pick": "Over",
     "total_line": 223.5,
+    "generated_at": "2026-11-16T17:07:38.645094+00:00"
+  },
+  {
+    "prediction_key": "b9dd15890ac45468b3e3ec1092f67c18",
+    "game_id": "b9dd15890ac45468b3e3ec1092f67c18",
+    "commence_time": "2026-11-17T01:10:00Z",
+    "home_team": "Minnesota Timberwolves",
+    "away_team": "Portland Trail Blazers",
+    "moneyline_pick": "Minnesota Timberwolves ML",
+    "total_pick": "Over",
+    "total_line": 227.5,
     "generated_at": "2026-11-16T17:07:38.645094+00:00"
   },
   {
@@ -2310,6 +2310,28 @@
     "generated_at": "2026-11-17T17:08:07.841964+00:00"
   },
   {
+    "prediction_key": "b7e3f453045a3162b3c4940f4b50ff32",
+    "game_id": "b7e3f453045a3162b3c4940f4b50ff32",
+    "commence_time": "2026-11-19T00:10:00Z",
+    "home_team": "Cleveland Cavaliers",
+    "away_team": "Memphis Grizzlies",
+    "moneyline_pick": "Cleveland Cavaliers ML",
+    "total_pick": "Under",
+    "total_line": 236.5,
+    "generated_at": "2026-11-18T17:07:41.381227+00:00"
+  },
+  {
+    "prediction_key": "f9ae24215832bbc1703c9836d0c96751",
+    "game_id": "f9ae24215832bbc1703c9836d0c96751",
+    "commence_time": "2026-11-19T00:10:00Z",
+    "home_team": "Indiana Pacers",
+    "away_team": "Houston Rockets",
+    "moneyline_pick": "Houston Rockets ML",
+    "total_pick": "Over",
+    "total_line": 225.5,
+    "generated_at": "2026-11-18T17:07:41.381227+00:00"
+  },
+  {
     "prediction_key": "b609888ea766ac28cd0e84f315d8f3d2",
     "game_id": "b609888ea766ac28cd0e84f315d8f3d2",
     "commence_time": "2026-11-19T00:10:00Z",
@@ -2329,28 +2351,6 @@
     "moneyline_pick": "Philadelphia 76ers ML",
     "total_pick": "Under",
     "total_line": 221.5,
-    "generated_at": "2026-11-18T17:07:41.381227+00:00"
-  },
-  {
-    "prediction_key": "f9ae24215832bbc1703c9836d0c96751",
-    "game_id": "f9ae24215832bbc1703c9836d0c96751",
-    "commence_time": "2026-11-19T00:10:00Z",
-    "home_team": "Indiana Pacers",
-    "away_team": "Houston Rockets",
-    "moneyline_pick": "Houston Rockets ML",
-    "total_pick": "Over",
-    "total_line": 225.5,
-    "generated_at": "2026-11-18T17:07:41.381227+00:00"
-  },
-  {
-    "prediction_key": "b7e3f453045a3162b3c4940f4b50ff32",
-    "game_id": "b7e3f453045a3162b3c4940f4b50ff32",
-    "commence_time": "2026-11-19T00:10:00Z",
-    "home_team": "Cleveland Cavaliers",
-    "away_team": "Memphis Grizzlies",
-    "moneyline_pick": "Cleveland Cavaliers ML",
-    "total_pick": "Under",
-    "total_line": 236.5,
     "generated_at": "2026-11-18T17:07:41.381227+00:00"
   },
   {
@@ -2420,17 +2420,6 @@
     "generated_at": "2026-11-18T17:07:41.381227+00:00"
   },
   {
-    "prediction_key": "4bdafbab228335fd29f62006a4bc932d",
-    "game_id": "4bdafbab228335fd29f62006a4bc932d",
-    "commence_time": "2026-11-19T03:10:00Z",
-    "home_team": "Sacramento Kings",
-    "away_team": "Phoenix Suns",
-    "moneyline_pick": "Phoenix Suns ML",
-    "total_pick": "Under",
-    "total_line": 227.5,
-    "generated_at": "2026-11-18T17:07:41.381227+00:00"
-  },
-  {
     "prediction_key": "2adabff2dca8b2ed4b39540a6a25ffb2",
     "game_id": "2adabff2dca8b2ed4b39540a6a25ffb2",
     "commence_time": "2026-11-19T03:10:00Z",
@@ -2439,6 +2428,17 @@
     "moneyline_pick": "Los Angeles Lakers ML",
     "total_pick": "Over",
     "total_line": 228.5,
+    "generated_at": "2026-11-18T17:07:41.381227+00:00"
+  },
+  {
+    "prediction_key": "4bdafbab228335fd29f62006a4bc932d",
+    "game_id": "4bdafbab228335fd29f62006a4bc932d",
+    "commence_time": "2026-11-19T03:10:00Z",
+    "home_team": "Sacramento Kings",
+    "away_team": "Phoenix Suns",
+    "moneyline_pick": "Phoenix Suns ML",
+    "total_pick": "Under",
+    "total_line": 227.5,
     "generated_at": "2026-11-18T17:07:41.381227+00:00"
   },
   {
@@ -2497,17 +2497,6 @@
     "generated_at": "2026-11-20T17:06:19.414990+00:00"
   },
   {
-    "prediction_key": "9051693857c6a0e5e1bc6bb2b4f6fe35",
-    "game_id": "9051693857c6a0e5e1bc6bb2b4f6fe35",
-    "commence_time": "2026-11-21T00:40:00Z",
-    "home_team": "Detroit Pistons",
-    "away_team": "Toronto Raptors",
-    "moneyline_pick": "Detroit Pistons ML",
-    "total_pick": "Over",
-    "total_line": 216.5,
-    "generated_at": "2026-11-20T17:06:19.414990+00:00"
-  },
-  {
     "prediction_key": "10e9b9aca502ce158d6a3a91bf00bfd2",
     "game_id": "10e9b9aca502ce158d6a3a91bf00bfd2",
     "commence_time": "2026-11-21T00:40:00Z",
@@ -2530,14 +2519,14 @@
     "generated_at": "2026-11-20T17:06:19.414990+00:00"
   },
   {
-    "prediction_key": "17e3a8dc71275a88b19d0d6750a5052c",
-    "game_id": "17e3a8dc71275a88b19d0d6750a5052c",
-    "commence_time": "2026-11-21T01:10:00Z",
-    "home_team": "Oklahoma City Thunder",
-    "away_team": "New Orleans Pelicans",
-    "moneyline_pick": "Oklahoma City Thunder ML",
-    "total_pick": "Under",
-    "total_line": 229.5,
+    "prediction_key": "9051693857c6a0e5e1bc6bb2b4f6fe35",
+    "game_id": "9051693857c6a0e5e1bc6bb2b4f6fe35",
+    "commence_time": "2026-11-21T00:40:00Z",
+    "home_team": "Detroit Pistons",
+    "away_team": "Toronto Raptors",
+    "moneyline_pick": "Detroit Pistons ML",
+    "total_pick": "Over",
+    "total_line": 216.5,
     "generated_at": "2026-11-20T17:06:19.414990+00:00"
   },
   {
@@ -2549,6 +2538,17 @@
     "moneyline_pick": "Chicago Bulls ML",
     "total_pick": "Over",
     "total_line": 238.5,
+    "generated_at": "2026-11-20T17:06:19.414990+00:00"
+  },
+  {
+    "prediction_key": "17e3a8dc71275a88b19d0d6750a5052c",
+    "game_id": "17e3a8dc71275a88b19d0d6750a5052c",
+    "commence_time": "2026-11-21T01:10:00Z",
+    "home_team": "Oklahoma City Thunder",
+    "away_team": "New Orleans Pelicans",
+    "moneyline_pick": "Oklahoma City Thunder ML",
+    "total_pick": "Under",
+    "total_line": 229.5,
     "generated_at": "2026-11-20T17:06:19.414990+00:00"
   },
   {
@@ -2728,17 +2728,6 @@
     "generated_at": "2026-11-22T17:06:27.088365+00:00"
   },
   {
-    "prediction_key": "35ca45d3e548dc7207fd7f1696ab16f5",
-    "game_id": "35ca45d3e548dc7207fd7f1696ab16f5",
-    "commence_time": "2026-11-24T00:10:00Z",
-    "home_team": "Charlotte Hornets",
-    "away_team": "Memphis Grizzlies",
-    "moneyline_pick": "Charlotte Hornets ML",
-    "total_pick": "Over",
-    "total_line": 215.5,
-    "generated_at": "2026-11-23T17:07:50.868852+00:00"
-  },
-  {
     "prediction_key": "ac6fb079d66ef35a2a77e22b5e94ef8d",
     "game_id": "ac6fb079d66ef35a2a77e22b5e94ef8d",
     "commence_time": "2026-11-24T00:10:00Z",
@@ -2747,6 +2736,17 @@
     "moneyline_pick": "Philadelphia 76ers ML",
     "total_pick": "Under",
     "total_line": 231.5,
+    "generated_at": "2026-11-23T17:07:50.868852+00:00"
+  },
+  {
+    "prediction_key": "35ca45d3e548dc7207fd7f1696ab16f5",
+    "game_id": "35ca45d3e548dc7207fd7f1696ab16f5",
+    "commence_time": "2026-11-24T00:10:00Z",
+    "home_team": "Charlotte Hornets",
+    "away_team": "Memphis Grizzlies",
+    "moneyline_pick": "Charlotte Hornets ML",
+    "total_pick": "Over",
+    "total_line": 215.5,
     "generated_at": "2026-11-23T17:07:50.868852+00:00"
   },
   {
@@ -2915,17 +2915,6 @@
     "generated_at": "2026-11-25T17:06:57.515341+00:00"
   },
   {
-    "prediction_key": "9e203cbbc6d37b7b0d9c08cb89fe0b28",
-    "game_id": "9e203cbbc6d37b7b0d9c08cb89fe0b28",
-    "commence_time": "2026-11-26T01:10:00Z",
-    "home_team": "Milwaukee Bucks",
-    "away_team": "Brooklyn Nets",
-    "moneyline_pick": "Milwaukee Bucks ML",
-    "total_pick": "Over",
-    "total_line": 233.5,
-    "generated_at": "2026-11-25T17:06:57.515341+00:00"
-  },
-  {
     "prediction_key": "698d6d78acf30f4ff4e4aaf6670249ee",
     "game_id": "698d6d78acf30f4ff4e4aaf6670249ee",
     "commence_time": "2026-11-26T01:10:00Z",
@@ -2934,6 +2923,17 @@
     "moneyline_pick": "Memphis Grizzlies ML",
     "total_pick": "Over",
     "total_line": 228.5,
+    "generated_at": "2026-11-25T17:06:57.515341+00:00"
+  },
+  {
+    "prediction_key": "9e203cbbc6d37b7b0d9c08cb89fe0b28",
+    "game_id": "9e203cbbc6d37b7b0d9c08cb89fe0b28",
+    "commence_time": "2026-11-26T01:10:00Z",
+    "home_team": "Milwaukee Bucks",
+    "away_team": "Brooklyn Nets",
+    "moneyline_pick": "Milwaukee Bucks ML",
+    "total_pick": "Over",
+    "total_line": 233.5,
     "generated_at": "2026-11-25T17:06:57.515341+00:00"
   },
   {
@@ -2948,17 +2948,6 @@
     "generated_at": "2026-11-25T17:06:57.515341+00:00"
   },
   {
-    "prediction_key": "9aa9f220709533d70d11f85fae886771",
-    "game_id": "9aa9f220709533d70d11f85fae886771",
-    "commence_time": "2026-11-26T03:10:00Z",
-    "home_team": "Portland Trail Blazers",
-    "away_team": "San Antonio Spurs",
-    "moneyline_pick": "San Antonio Spurs ML",
-    "total_pick": "Over",
-    "total_line": 224.5,
-    "generated_at": "2026-11-25T17:06:57.515341+00:00"
-  },
-  {
     "prediction_key": "e6df92326adb480e427bb7c10f445c60",
     "game_id": "e6df92326adb480e427bb7c10f445c60",
     "commence_time": "2026-11-26T03:10:00Z",
@@ -2967,6 +2956,17 @@
     "moneyline_pick": "Golden State Warriors ML",
     "total_pick": "Over",
     "total_line": 217.5,
+    "generated_at": "2026-11-25T17:06:57.515341+00:00"
+  },
+  {
+    "prediction_key": "9aa9f220709533d70d11f85fae886771",
+    "game_id": "9aa9f220709533d70d11f85fae886771",
+    "commence_time": "2026-11-26T03:10:00Z",
+    "home_team": "Portland Trail Blazers",
+    "away_team": "San Antonio Spurs",
+    "moneyline_pick": "San Antonio Spurs ML",
+    "total_pick": "Over",
+    "total_line": 224.5,
     "generated_at": "2026-11-25T17:06:57.515341+00:00"
   },
   {
@@ -3113,17 +3113,6 @@
     "generated_at": "2026-11-28T17:06:39.972537+00:00"
   },
   {
-    "prediction_key": "1ef1f5b9c8c88c584772f64a0d9a9435",
-    "game_id": "1ef1f5b9c8c88c584772f64a0d9a9435",
-    "commence_time": "2026-11-29T01:10:00Z",
-    "home_team": "Chicago Bulls",
-    "away_team": "Indiana Pacers",
-    "moneyline_pick": "Chicago Bulls ML",
-    "total_pick": "Under",
-    "total_line": 232.5,
-    "generated_at": "2026-11-28T17:06:39.972537+00:00"
-  },
-  {
     "prediction_key": "638cefeed67cdd691e1686e024981563",
     "game_id": "638cefeed67cdd691e1686e024981563",
     "commence_time": "2026-11-29T01:10:00Z",
@@ -3132,6 +3121,17 @@
     "moneyline_pick": "Oklahoma City Thunder ML",
     "total_pick": "Over",
     "total_line": 228.5,
+    "generated_at": "2026-11-28T17:06:39.972537+00:00"
+  },
+  {
+    "prediction_key": "1ef1f5b9c8c88c584772f64a0d9a9435",
+    "game_id": "1ef1f5b9c8c88c584772f64a0d9a9435",
+    "commence_time": "2026-11-29T01:10:00Z",
+    "home_team": "Chicago Bulls",
+    "away_team": "Indiana Pacers",
+    "moneyline_pick": "Chicago Bulls ML",
+    "total_pick": "Under",
+    "total_line": 232.5,
     "generated_at": "2026-11-28T17:06:39.972537+00:00"
   },
   {
@@ -3157,17 +3157,6 @@
     "generated_at": "2026-11-29T17:06:42.408383+00:00"
   },
   {
-    "prediction_key": "ebe57bacdd38a77e9b672e58528b0fce",
-    "game_id": "ebe57bacdd38a77e9b672e58528b0fce",
-    "commence_time": "2026-11-29T21:10:00Z",
-    "home_team": "San Antonio Spurs",
-    "away_team": "Boston Celtics",
-    "moneyline_pick": "San Antonio Spurs ML",
-    "total_pick": "Over",
-    "total_line": 214.5,
-    "generated_at": "2026-11-29T17:06:42.408383+00:00"
-  },
-  {
     "prediction_key": "26e59e2a8b2f6c27e65521cc6c575071",
     "game_id": "26e59e2a8b2f6c27e65521cc6c575071",
     "commence_time": "2026-11-29T21:10:00Z",
@@ -3176,6 +3165,17 @@
     "moneyline_pick": "Los Angeles Lakers ML",
     "total_pick": "Under",
     "total_line": 230.5,
+    "generated_at": "2026-11-29T17:06:42.408383+00:00"
+  },
+  {
+    "prediction_key": "ebe57bacdd38a77e9b672e58528b0fce",
+    "game_id": "ebe57bacdd38a77e9b672e58528b0fce",
+    "commence_time": "2026-11-29T21:10:00Z",
+    "home_team": "San Antonio Spurs",
+    "away_team": "Boston Celtics",
+    "moneyline_pick": "San Antonio Spurs ML",
+    "total_pick": "Over",
+    "total_line": 214.5,
     "generated_at": "2026-11-29T17:06:42.408383+00:00"
   },
   {
@@ -3254,6 +3254,83 @@
     "total_pick": "Over",
     "total_line": 220.5,
     "generated_at": "2026-11-29T17:06:42.408383+00:00"
+  },
+  {
+    "prediction_key": "de9f19b83a0f6edafafcecfa5b541362",
+    "game_id": "de9f19b83a0f6edafafcecfa5b541362",
+    "commence_time": "2026-12-01T00:10:00Z",
+    "home_team": "Detroit Pistons",
+    "away_team": "Denver Nuggets",
+    "moneyline_pick": "Detroit Pistons ML",
+    "total_pick": "Over",
+    "total_line": 218.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
+  },
+  {
+    "prediction_key": "162f2ba4faa79fcb40684730850ad756",
+    "game_id": "162f2ba4faa79fcb40684730850ad756",
+    "commence_time": "2026-12-01T00:10:00Z",
+    "home_team": "Charlotte Hornets",
+    "away_team": "Washington Wizards",
+    "moneyline_pick": "Charlotte Hornets ML",
+    "total_pick": "Over",
+    "total_line": 213.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
+  },
+  {
+    "prediction_key": "d9f21ab3a43255f67dd938ca8cb7fed9",
+    "game_id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+    "commence_time": "2026-12-01T00:40:00Z",
+    "home_team": "Houston Rockets",
+    "away_team": "Los Angeles Lakers",
+    "moneyline_pick": "Houston Rockets ML",
+    "total_pick": "Under",
+    "total_line": 221.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
+  },
+  {
+    "prediction_key": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+    "game_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
+    "commence_time": "2026-12-01T00:40:00Z",
+    "home_team": "Brooklyn Nets",
+    "away_team": "Oklahoma City Thunder",
+    "moneyline_pick": "Oklahoma City Thunder ML",
+    "total_pick": "Over",
+    "total_line": 225.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
+  },
+  {
+    "prediction_key": "31e81e4a50181633553a1cc4f91472de",
+    "game_id": "31e81e4a50181633553a1cc4f91472de",
+    "commence_time": "2026-12-01T01:10:00Z",
+    "home_team": "Dallas Mavericks",
+    "away_team": "Boston Celtics",
+    "moneyline_pick": "Boston Celtics ML",
+    "total_pick": "Over",
+    "total_line": 217.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
+  },
+  {
+    "prediction_key": "8d7d3f1801bfae92801ef12a01683623",
+    "game_id": "8d7d3f1801bfae92801ef12a01683623",
+    "commence_time": "2026-12-01T01:10:00Z",
+    "home_team": "Milwaukee Bucks",
+    "away_team": "San Antonio Spurs",
+    "moneyline_pick": "San Antonio Spurs ML",
+    "total_pick": "Over",
+    "total_line": 223.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
+  },
+  {
+    "prediction_key": "6f9f1ab05990653e8c9b6dc806d9ecae",
+    "game_id": "6f9f1ab05990653e8c9b6dc806d9ecae",
+    "commence_time": "2026-12-01T03:10:00Z",
+    "home_team": "Sacramento Kings",
+    "away_team": "New Orleans Pelicans",
+    "moneyline_pick": "New Orleans Pelicans ML",
+    "total_pick": "Under",
+    "total_line": 228.5,
+    "generated_at": "2026-11-30T14:23:05.985401+00:00"
   },
   {
     "prediction_key": "a6555e8b7252dfb32f1817fc8c59ad83",
