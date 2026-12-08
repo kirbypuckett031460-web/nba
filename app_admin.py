@@ -125,7 +125,7 @@ with left:
 
 with right:
     st.subheader("GitHub Workflow Control")
-    st.caption("Scheduled workflow also runs automatically every day at noon ET.")
+    st.caption("Scheduled workflow runs automatically every day at 9:00 AM ET and once pre-lock.")
     branch_ref = st.text_input("Workflow branch ref", value=os.getenv("GITHUB_REF_NAME", "main"))
     if st.button("Run Daily Workflow Now", use_container_width=True):
         missing = [k for k, v in {
