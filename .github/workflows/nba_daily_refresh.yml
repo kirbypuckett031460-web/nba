@@ -198,7 +198,8 @@ jobs:
           git push
 
       - name: Post picks to Discord
-        if: github.event_name != 'schedule' || steps.schedule_check.outputs.run_refresh == 'true'
+        # Post on every refresh execution path, even if commit/push later has issues.
+        if: always() && (github.event_name != 'schedule' || steps.schedule_check.outputs.run_refresh == 'true')
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
