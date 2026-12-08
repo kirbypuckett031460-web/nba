@@ -2,7 +2,9 @@ name: nba-daily-refresh
 
 on:
   schedule:
-    # Runs at both 16:00 and 17:00 UTC, then filters to exactly noon ET in-step.
+    # Trigger both DST candidates, then filter to exact ET times in-step:
+    # 8:30 AM ET and 12:00 PM ET.
+    - cron: "30 12,13 * * *"
     - cron: "0 16,17 * * *"
   workflow_dispatch:
     inputs:
@@ -36,8 +38,8 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Check noon ET window
-        id: noon_check
+      - name: Check ET schedule window
+        id: schedule_check
         if: github.event_name == 'schedule'
         run: |
           python - <<'PY'
@@ -47,18 +49,20 @@ jobs:
           now_et = datetime.now(pytz.timezone("America/New_York"))
           print(f"Current ET time: {now_et}")
           output_path = os.environ["GITHUB_OUTPUT"]
-          if now_et.hour != 12:
-              print("Not noon ET. Marking run as skipped.")
+          is_morning_slot = now_et.hour == 8 and now_et.minute == 30
+          is_noon_slot = now_et.hour == 12 and now_et.minute == 0
+          if not (is_morning_slot or is_noon_slot):
+              print("Not 8:30 AM ET or 12:00 PM ET. Marking run as skipped.")
               with open(output_path, "a", encoding="utf-8") as f:
                   f.write("run_refresh=false\n")
           else:
-              print("Noon ET confirmed.")
+              print("Scheduled ET refresh window confirmed.")
               with open(output_path, "a", encoding="utf-8") as f:
                   f.write("run_refresh=true\n")
           PY
 
       - name: Generate model predictions
-        if: github.event_name != 'schedule' || steps.noon_check.outputs.run_refresh == 'true'
+        if: github.event_name != 'schedule' || steps.schedule_check.outputs.run_refresh == 'true'
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
@@ -78,7 +82,7 @@ jobs:
           python scripts/daily_refresh.py
 
       - name: Commit refreshed data
-        if: github.event_name != 'schedule' || steps.noon_check.outputs.run_refresh == 'true'
+        if: github.event_name != 'schedule' || steps.schedule_check.outputs.run_refresh == 'true'
         run: |
           if [ ! -f data/latest_predictions.json ] || [ ! -f data/latest_summary.json ]; then
             echo "Expected prediction output files were not generated."
@@ -99,7 +103,7 @@ jobs:
           git push
 
       - name: Post picks to Discord
-        if: github.event_name != 'schedule' || steps.noon_check.outputs.run_refresh == 'true'
+        if: github.event_name != 'schedule' || steps.schedule_check.outputs.run_refresh == 'true'
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
