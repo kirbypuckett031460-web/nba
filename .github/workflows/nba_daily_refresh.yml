@@ -2,10 +2,10 @@ name: nba-daily-refresh
 
 on:
   schedule:
-    # Trigger both DST candidates, then filter to exact ET times in-step:
-    # 8:30 AM ET and 12:00 PM ET.
-    - cron: "30 12,13 * * *"
-    - cron: "0 16,17 * * *"
+    # Poll every 30 minutes across NBA-day ET hours. The in-step guard
+    # executes only at 9:00 AM ET and once in a pre-lock window.
+    - cron: "0,30 13-23 * * *"
+    - cron: "0,30 0-4 * * *"
   workflow_dispatch:
     inputs:
       target_date:
@@ -38,27 +38,122 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Check ET schedule window
+      - name: Check ET schedule and pre-lock window
         id: schedule_check
         if: github.event_name == 'schedule'
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+          ODDSAPI_KEY: ${{ secrets.ODDSAPI_KEY }}
+          PRELOCK_WINDOW_MINUTES: "45"
         run: |
           python - <<'PY'
-          from datetime import datetime
+          from datetime import datetime, timedelta
+          import json
+          from pathlib import Path
           import pytz
           import os
+          import requests
+
+          def _resolve_api_key() -> str:
+              for key_name in ("ODDS_API_KEY", "THE_ODDS_API_KEY", "ODDSAPI_KEY"):
+                  value = (os.getenv(key_name, "") or "").strip()
+                  if value:
+                      return value
+              return ""
+
+          def _first_tip_today_et(api_key: str, now_et: datetime):
+              if not api_key:
+                  return None
+              params = {
+                  "apiKey": api_key,
+                  "regions": "us",
+                  "markets": "h2h",
+                  "bookmakers": "fanduel",
+                  "oddsFormat": "american",
+                  "dateFormat": "iso",
+              }
+              response = requests.get(
+                  "https://api.the-odds-api.com/v4/sports/basketball_nba/odds",
+                  params=params,
+                  timeout=20,
+              )
+              response.raise_for_status()
+              data = response.json()
+              starts = []
+              for game in data:
+                  commence = game.get("commence_time")
+                  if not commence:
+                      continue
+                  try:
+                      start_et = datetime.fromisoformat(commence.replace("Z", "+00:00")).astimezone(now_et.tzinfo)
+                  except Exception:
+                      continue
+                  if start_et.date() == now_et.date():
+                      starts.append(start_et)
+              if not starts:
+                  return None
+              return min(starts)
+
+          def _already_refreshed_in_window(window_start_et: datetime) -> bool:
+              summary_path = Path("data/latest_summary.json")
+              if not summary_path.exists():
+                  return False
+              try:
+                  summary = json.loads(summary_path.read_text(encoding="utf-8"))
+                  generated_at = summary.get("generated_at")
+                  if not generated_at:
+                      return False
+                  generated_ts = datetime.fromisoformat(str(generated_at).replace("Z", "+00:00"))
+                  generated_et = generated_ts.astimezone(window_start_et.tzinfo)
+                  return generated_et >= window_start_et
+              except Exception:
+                  return False
+
           now_et = datetime.now(pytz.timezone("America/New_York"))
           print(f"Current ET time: {now_et}")
           output_path = os.environ["GITHUB_OUTPUT"]
-          is_morning_slot = now_et.hour == 8 and now_et.minute == 30
-          is_noon_slot = now_et.hour == 12 and now_et.minute == 0
-          if not (is_morning_slot or is_noon_slot):
-              print("Not 8:30 AM ET or 12:00 PM ET. Marking run as skipped.")
-              with open(output_path, "a", encoding="utf-8") as f:
-                  f.write("run_refresh=false\n")
+
+          run_refresh = False
+          run_reason = "none"
+
+          # Guaranteed daily refresh at 9:00 AM ET.
+          if now_et.hour == 9 and now_et.minute == 0:
+              run_refresh = True
+              run_reason = "daily_9am_et"
           else:
-              print("Scheduled ET refresh window confirmed.")
-              with open(output_path, "a", encoding="utf-8") as f:
-                  f.write("run_refresh=true\n")
+              api_key = _resolve_api_key()
+              if not api_key:
+                  print("No Odds API key available in schedule check; skipping pre-lock evaluation.")
+              else:
+                  first_tip_et = _first_tip_today_et(api_key=api_key, now_et=now_et)
+                  if first_tip_et is None:
+                      print("No same-day games found from Odds API; skipping pre-lock refresh.")
+                  else:
+                      window_minutes = int(os.getenv("PRELOCK_WINDOW_MINUTES", "45"))
+                      window_start_et = first_tip_et - timedelta(minutes=window_minutes)
+                      print(
+                          f"First tip ET: {first_tip_et}; pre-lock window: "
+                          f"{window_start_et} -> {first_tip_et}"
+                      )
+                      in_window = window_start_et <= now_et < first_tip_et
+                      if in_window:
+                          if _already_refreshed_in_window(window_start_et):
+                              print("Pre-lock refresh already completed in current window; skipping.")
+                          else:
+                              run_refresh = True
+                              run_reason = "pre_lock_window"
+                      else:
+                          print("Current ET time is outside pre-lock window.")
+
+          with open(output_path, "a", encoding="utf-8") as f:
+              f.write(f"run_refresh={'true' if run_refresh else 'false'}\n")
+              f.write(f"run_reason={run_reason}\n")
+
+          if run_refresh:
+              print(f"Scheduled ET refresh confirmed ({run_reason}).")
+          else:
+              print("Scheduled run skipped.")
           PY
 
       - name: Generate model predictions
