@@ -95,7 +95,7 @@ jobs:
                   return None
               return min(starts)
 
-          def _already_refreshed_in_window(window_start_et: datetime) -> bool:
+          def _already_refreshed_since(window_start_et: datetime) -> bool:
               summary_path = Path("data/latest_summary.json")
               if not summary_path.exists():
                   return False
@@ -116,11 +116,16 @@ jobs:
 
           run_refresh = False
           run_reason = "none"
+          no_games_today = False
 
-          # Guaranteed daily refresh at 9:00 AM ET.
-          if now_et.hour == 9 and now_et.minute == 0:
-              run_refresh = True
-              run_reason = "daily_9am_et"
+          # Guaranteed daily refresh around 9:00 AM ET, resilient to slight runner delays.
+          daily_window_start = now_et.replace(hour=9, minute=0, second=0, microsecond=0)
+          if daily_window_start <= now_et < (daily_window_start + timedelta(minutes=30)):
+              if _already_refreshed_since(daily_window_start):
+                  print("9:00 AM ET daily refresh already completed; skipping duplicate.")
+              else:
+                  run_refresh = True
+                  run_reason = "daily_9am_et"
           else:
               api_key = _resolve_api_key()
               if not api_key:
@@ -128,6 +133,7 @@ jobs:
               else:
                   first_tip_et = _first_tip_today_et(api_key=api_key, now_et=now_et)
                   if first_tip_et is None:
+                      no_games_today = True
                       print("No same-day games found from Odds API; skipping pre-lock refresh.")
                   else:
                       window_minutes = int(os.getenv("PRELOCK_WINDOW_MINUTES", "45"))
@@ -138,13 +144,21 @@ jobs:
                       )
                       in_window = window_start_et <= now_et < first_tip_et
                       if in_window:
-                          if _already_refreshed_in_window(window_start_et):
+                          if _already_refreshed_since(window_start_et):
                               print("Pre-lock refresh already completed in current window; skipping.")
                           else:
                               run_refresh = True
                               run_reason = "pre_lock_window"
                       else:
                           print("Current ET time is outside pre-lock window.")
+              # No-game-day fallback: still run once (for grading/records), even
+              # without a pre-lock window, after the daily 9 AM ET gate.
+              if no_games_today and not run_refresh:
+                  day_start = now_et.replace(hour=0, minute=0, second=0, microsecond=0)
+                  if now_et >= daily_window_start and not _already_refreshed_since(day_start):
+                      run_refresh = True
+                      run_reason = "no_games_daily_fallback"
+                      print("No-game-day fallback refresh enabled.")
 
           with open(output_path, "a", encoding="utf-8") as f:
               f.write(f"run_refresh={'true' if run_refresh else 'false'}\n")
