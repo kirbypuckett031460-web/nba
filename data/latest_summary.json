@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T16:01:58.980191+00:00",
+  "generated_at": "2026-12-16T23:33:47.521583+00:00",
   "games_count": 13,
   "metrics": {
-    "moneyline_auc": 0.74311975548066,
-    "moneyline_log_loss": 0.6092959219773522,
-    "total_mae": 15.142982131167654,
-    "sample_games": 5664.0
+    "moneyline_auc": 0.6827268383098265,
+    "moneyline_log_loss": 0.6558583358760096,
+    "total_mae": 15.911546934456243,
+    "sample_games": 5282.0
   },
   "filter_date": "2026-12-16",
   "filter_timezone": "America/New_York",
@@ -13,25 +13,25 @@
     "moneyline": {
       "yesterday_record": "2-0",
       "yesterday_pct": 100.0,
-      "ytd_record": "216-167",
-      "ytd_pct": 56.4,
+      "ytd_record": "201-158",
+      "ytd_pct": 56.0,
       "yesterday_wins": 2,
       "yesterday_losses": 0,
       "yesterday_pushes": 0,
-      "ytd_wins": 216,
-      "ytd_losses": 167,
+      "ytd_wins": 201,
+      "ytd_losses": 158,
       "ytd_pushes": 0
     },
     "totals": {
       "yesterday_record": "1-1",
       "yesterday_pct": 50.0,
-      "ytd_record": "197-186",
-      "ytd_pct": 51.4,
+      "ytd_record": "180-179",
+      "ytd_pct": 50.1,
       "yesterday_wins": 1,
       "yesterday_losses": 1,
       "yesterday_pushes": 0,
-      "ytd_wins": 197,
-      "ytd_losses": 186,
+      "ytd_wins": 180,
+      "ytd_losses": 179,
       "ytd_pushes": 0
     }
   },
