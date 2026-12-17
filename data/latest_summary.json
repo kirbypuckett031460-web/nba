@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T14:05:33.793971+00:00",
+  "generated_at": "2026-12-17T23:33:55.134749+00:00",
   "games_count": 3,
   "metrics": {
-    "moneyline_auc": 0.6792177361211247,
-    "moneyline_log_loss": 0.6639245252190779,
-    "total_mae": 15.892323536433732,
-    "sample_games": 4104.0
+    "moneyline_auc": 0.6827268383098265,
+    "moneyline_log_loss": 0.6558583358760096,
+    "total_mae": 15.911546934456243,
+    "sample_games": 5282.0
   },
   "filter_date": "2026-12-17",
   "filter_timezone": "America/New_York",
