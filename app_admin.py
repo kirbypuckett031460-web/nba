@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hmac
+import json
 import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -170,6 +171,32 @@ if payload.get("filter_date"):
     )
 if payload.get("model_metrics"):
     st.json(payload["model_metrics"])
+
+if settings.diagnostics_path.exists():
+    try:
+        diagnostics_payload = json.loads(settings.diagnostics_path.read_text(encoding="utf-8"))
+    except Exception:
+        diagnostics_payload = None
+    if diagnostics_payload:
+        records = diagnostics_payload.get("records", {})
+        ml_week = records.get("moneyline_last_7_days", {})
+        tot_week = records.get("totals_last_7_days", {})
+        st.subheader("Automated Diagnostics (Last 7 Days)")
+        d1, d2 = st.columns(2)
+        with d1:
+            st.metric("Moneyline (7D)", ml_week.get("record", "0-0"))
+            st.caption(f"{float(ml_week.get('pct', 0.0)):.1f}%")
+        with d2:
+            st.metric("Totals (7D)", tot_week.get("record", "0-0"))
+            st.caption(f"{float(tot_week.get('pct', 0.0)):.1f}%")
+
+        notes = diagnostics_payload.get("notes", [])
+        if isinstance(notes, list) and notes:
+            st.markdown("**Model opportunity notes**")
+            for note in notes:
+                st.markdown(f"- {note}")
+        with st.expander("View full diagnostics JSON"):
+            st.json(diagnostics_payload)
 
 if not games:
     st.info("No prediction data found yet. Run generation to populate.")

@@ -14,6 +14,8 @@ if str(REPO_ROOT) not in sys.path:
 
 from src.nba_model.pipeline import generate_predictions
 from src.nba_model.odds import OddsApiAuthError
+from src.nba_model.diagnostics import build_diagnostics_report
+from src.nba_model.performance import load_pick_history
 from src.nba_model.settings import AppSettings
 
 
@@ -32,6 +34,13 @@ def _write_summary(payload: dict, refresh_status: str, refresh_message: str | No
         summary["refresh_message"] = refresh_message
     summary_path.parent.mkdir(parents=True, exist_ok=True)
     summary_path.write_text(json.dumps(summary, indent=2), encoding="utf-8")
+
+
+def _write_diagnostics(settings: AppSettings, target_timezone: str) -> None:
+    history_df = load_pick_history(settings.picks_history_path)
+    report = build_diagnostics_report(history_df=history_df, timezone=target_timezone)
+    settings.diagnostics_path.parent.mkdir(parents=True, exist_ok=True)
+    settings.diagnostics_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
 
 
 def _candidate_api_keys() -> list[str]:
@@ -82,6 +91,7 @@ def main() -> None:
                 target_timezone=target_timezone,
             )
             _write_summary(payload, refresh_status="fresh")
+            _write_diagnostics(settings=settings, target_timezone=target_timezone)
             print(f"Generated {len(payload.get('games', []))} games into {settings.predictions_path}")
             return
         except OddsApiAuthError as exc:
@@ -100,6 +110,7 @@ def main() -> None:
             refresh_status="locked",
             refresh_message=str(slate_lock_error),
         )
+        _write_diagnostics(settings=base_settings, target_timezone=target_timezone)
         print("Slate locked. Kept existing published predictions unchanged.")
         return
 
@@ -113,6 +124,7 @@ def main() -> None:
             refresh_status="stale_odds_auth_failed",
             refresh_message=str(auth_error),
         )
+        _write_diagnostics(settings=base_settings, target_timezone=target_timezone)
         print("Odds API auth failed. Kept existing published predictions and updated summary status.")
         return
 
