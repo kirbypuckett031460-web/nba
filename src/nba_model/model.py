@@ -517,6 +517,11 @@ def predict_from_odds(bundle: TrainingBundle, odds_df: pd.DataFrame, min_edge_pc
                     total_pick = "Over"
                 elif projected_gap <= -8.0:
                     total_pick = "Under"
+                # High NBA totals have trended over-inflated this season.
+                # Lean under on very high lines unless model projects a clear
+                # over signal above market.
+                if pd.notna(over_line) and float(over_line) >= 238.0 and projected_gap < 4.0:
+                    total_pick = "Under"
         elif np.isfinite(over_edge) and np.isfinite(under_edge):
             total_pick = "Over" if over_edge >= under_edge else "Under"
         elif np.isfinite(over_prob) and np.isfinite(under_prob):

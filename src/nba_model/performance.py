@@ -112,6 +112,16 @@ def update_pick_history(path: Path, predictions_df: pd.DataFrame, generated_at: 
                 "moneyline_pick": row.get("moneyline_pick"),
                 "total_pick": row.get("total_pick"),
                 "total_line": row.get("total_line"),
+                "home_moneyline": row.get("home_moneyline"),
+                "away_moneyline": row.get("away_moneyline"),
+                "best_moneyline_edge_pct": row.get("best_moneyline_edge_pct"),
+                "over_edge_pct": row.get("over_edge_pct"),
+                "under_edge_pct": row.get("under_edge_pct"),
+                "model_home_win_prob": row.get("model_home_win_prob"),
+                "model_away_win_prob": row.get("model_away_win_prob"),
+                "model_over_prob": row.get("model_over_prob"),
+                "model_under_prob": row.get("model_under_prob"),
+                "model_projected_total": row.get("model_projected_total"),
                 "generated_at": generated_at,
             }
             key = record["prediction_key"]

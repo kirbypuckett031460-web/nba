@@ -74,14 +74,20 @@ Admin app:
 streamlit run app_admin.py
 ```
 
-## Daily automation at noon ET
+## Daily automation
 
 Workflow file: `.github/workflows/nba_daily_refresh.yml`
 
-- Scheduled daily and DST-safe by running at both `16:00` and `17:00` UTC, then filtering in-step for exactly noon in `America/New_York`.
+- Scheduled and DST-safe with in-workflow ET guards:
+  - one run at/around **9:00 AM ET**
+  - one dynamic run in a **pre-lock window** before first tip
+  - one no-game-day fallback run (for grading continuity)
 - Pulls latest lines from The Odds API.
 - Retrains model + regenerates prediction files.
-- Commits updated `data/latest_predictions.json` and `data/latest_summary.json`.
+- Commits updated diagnostics/reporting artifacts:
+  - `data/latest_predictions.json`
+  - `data/latest_summary.json`
+  - `data/latest_diagnostics.json`
 
 Set repo secret:
 
@@ -105,3 +111,12 @@ Streamlit apps are embedded with an `<iframe>` from a deployed URL (Streamlit Cl
   - yesterday
   - current season YTD
 - If no completed games exist yet (e.g., before opening night), cards correctly show `0-0` and `0.0%`.
+
+## Automated diagnostics snapshot
+
+- Each workflow refresh writes `data/latest_diagnostics.json` with:
+  - YTD and last-7-day records (moneyline/totals)
+  - totals side split (Over vs Under) for YTD and last 7 days
+  - totals line-bucket performance
+  - projection-direction contradiction rate (when available)
+  - recent 14-day trend and generated opportunity notes
