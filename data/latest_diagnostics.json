@@ -1,0 +1,374 @@
+{
+  "generated_at": "2026-12-18T23:34:16.406210Z",
+  "as_of_date_et": "2026-12-18",
+  "season": "2026-27",
+  "records": {
+    "moneyline_ytd": {
+      "record": "211-163",
+      "wins": 211,
+      "losses": 163,
+      "pushes": 0,
+      "pct": 56.4,
+      "sample_size": 374
+    },
+    "totals_ytd": {
+      "record": "189-185",
+      "wins": 189,
+      "losses": 185,
+      "pushes": 0,
+      "pct": 50.5,
+      "sample_size": 374
+    },
+    "moneyline_last_7_days": {
+      "record": "28-14",
+      "wins": 28,
+      "losses": 14,
+      "pushes": 0,
+      "pct": 66.7,
+      "sample_size": 42
+    },
+    "totals_last_7_days": {
+      "record": "25-17",
+      "wins": 25,
+      "losses": 17,
+      "pushes": 0,
+      "pct": 59.5,
+      "sample_size": 42
+    }
+  },
+  "totals_side_split": {
+    "ytd": {
+      "Over": {
+        "record": "116-120",
+        "wins": 116,
+        "losses": 120,
+        "pushes": 0,
+        "pct": 49.2,
+        "sample_size": 236
+      },
+      "Under": {
+        "record": "73-65",
+        "wins": 73,
+        "losses": 65,
+        "pushes": 0,
+        "pct": 52.9,
+        "sample_size": 138
+      }
+    },
+    "last_7_days": {
+      "Over": {
+        "record": "20-10",
+        "wins": 20,
+        "losses": 10,
+        "pushes": 0,
+        "pct": 66.7,
+        "sample_size": 30
+      },
+      "Under": {
+        "record": "5-7",
+        "wins": 5,
+        "losses": 7,
+        "pushes": 0,
+        "pct": 41.7,
+        "sample_size": 12
+      }
+    }
+  },
+  "totals_line_buckets_ytd": [
+    {
+      "record": "46-36",
+      "wins": 46,
+      "losses": 36,
+      "pushes": 0,
+      "pct": 56.1,
+      "sample_size": 82,
+      "bucket": "<220"
+    },
+    {
+      "record": "83-85",
+      "wins": 83,
+      "losses": 85,
+      "pushes": 0,
+      "pct": 49.4,
+      "sample_size": 168,
+      "bucket": "220-229.5"
+    },
+    {
+      "record": "58-57",
+      "wins": 58,
+      "losses": 57,
+      "pushes": 0,
+      "pct": 50.4,
+      "sample_size": 115,
+      "bucket": "230-239.5"
+    },
+    {
+      "record": "2-7",
+      "wins": 2,
+      "losses": 7,
+      "pushes": 0,
+      "pct": 22.2,
+      "sample_size": 9,
+      "bucket": "240+"
+    }
+  ],
+  "totals_projection_direction_contradictions_ytd": null,
+  "daily_trend_last_14_days": [
+    {
+      "date": "2026-12-04",
+      "moneyline": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 2
+      },
+      "totals": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 2
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "moneyline": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 2
+      },
+      "totals": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "pushes": 0,
+        "pct": 100.0,
+        "sample_size": 2
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "moneyline": {
+        "record": "3-3",
+        "wins": 3,
+        "losses": 3,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 6
+      },
+      "totals": {
+        "record": "5-1",
+        "wins": 5,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 83.3,
+        "sample_size": 6
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "moneyline": {
+        "record": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 75.0,
+        "sample_size": 4
+      },
+      "totals": {
+        "record": "3-1",
+        "wins": 3,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 75.0,
+        "sample_size": 4
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "moneyline": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "pushes": 0,
+        "pct": 100.0,
+        "sample_size": 2
+      },
+      "totals": {
+        "record": "0-2",
+        "wins": 0,
+        "losses": 2,
+        "pushes": 0,
+        "pct": 0.0,
+        "sample_size": 2
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "moneyline": {
+        "record": "5-7",
+        "wins": 5,
+        "losses": 7,
+        "pushes": 0,
+        "pct": 41.7,
+        "sample_size": 12
+      },
+      "totals": {
+        "record": "8-4",
+        "wins": 8,
+        "losses": 4,
+        "pushes": 0,
+        "pct": 66.7,
+        "sample_size": 12
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "moneyline": {
+        "record": "0-1",
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 0.0,
+        "sample_size": 1
+      },
+      "totals": {
+        "record": "1-0",
+        "wins": 1,
+        "losses": 0,
+        "pushes": 0,
+        "pct": 100.0,
+        "sample_size": 1
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "moneyline": {
+        "record": "5-3",
+        "wins": 5,
+        "losses": 3,
+        "pushes": 0,
+        "pct": 62.5,
+        "sample_size": 8
+      },
+      "totals": {
+        "record": "4-4",
+        "wins": 4,
+        "losses": 4,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 8
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "moneyline": {
+        "record": "4-1",
+        "wins": 4,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 80.0,
+        "sample_size": 5
+      },
+      "totals": {
+        "record": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "pushes": 0,
+        "pct": 60.0,
+        "sample_size": 5
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "moneyline": {
+        "record": "7-4",
+        "wins": 7,
+        "losses": 4,
+        "pushes": 0,
+        "pct": 63.6,
+        "sample_size": 11
+      },
+      "totals": {
+        "record": "7-4",
+        "wins": 7,
+        "losses": 4,
+        "pushes": 0,
+        "pct": 63.6,
+        "sample_size": 11
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "moneyline": {
+        "record": "2-0",
+        "wins": 2,
+        "losses": 0,
+        "pushes": 0,
+        "pct": 100.0,
+        "sample_size": 2
+      },
+      "totals": {
+        "record": "1-1",
+        "wins": 1,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 2
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "moneyline": {
+        "record": "8-4",
+        "wins": 8,
+        "losses": 4,
+        "pushes": 0,
+        "pct": 66.7,
+        "sample_size": 12
+      },
+      "totals": {
+        "record": "7-5",
+        "wins": 7,
+        "losses": 5,
+        "pushes": 0,
+        "pct": 58.3,
+        "sample_size": 12
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "moneyline": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 66.7,
+        "sample_size": 3
+      },
+      "totals": {
+        "record": "2-1",
+        "wins": 2,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 66.7,
+        "sample_size": 3
+      }
+    }
+  ],
+  "notes": [
+    "Totals YTD is near break-even; continue tightening pick selection in weaker market segments.",
+    "Over picks are underperforming Under picks; reduce marginal Over exposure and demand stronger Over signals.",
+    "Very high totals (240+) are underperforming; keep conservative bias unless projection shows clear separation."
+  ],
+  "coverage": {
+    "history_rows": 399,
+    "matched_result_rows": 374
+  }
+}
