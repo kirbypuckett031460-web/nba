@@ -1,105 +1,105 @@
 {
-  "generated_at": "2026-12-23T23:34:26.274353Z",
-  "as_of_date_et": "2026-12-23",
+  "generated_at": "2026-12-24T14:06:43.054147Z",
+  "as_of_date_et": "2026-12-24",
   "season": "2026-27",
   "records": {
     "moneyline_ytd": {
-      "record": "233-177",
-      "wins": 233,
-      "losses": 177,
+      "record": "242-182",
+      "wins": 242,
+      "losses": 182,
       "pushes": 0,
-      "pct": 56.8,
-      "sample_size": 410
+      "pct": 57.1,
+      "sample_size": 424
     },
     "totals_ytd": {
-      "record": "204-206",
-      "wins": 204,
-      "losses": 206,
+      "record": "211-213",
+      "wins": 211,
+      "losses": 213,
       "pushes": 0,
       "pct": 49.8,
-      "sample_size": 410
+      "sample_size": 424
     },
     "moneyline_last_7_days": {
-      "record": "32-19",
-      "wins": 32,
-      "losses": 19,
+      "record": "33-20",
+      "wins": 33,
+      "losses": 20,
       "pushes": 0,
-      "pct": 62.7,
-      "sample_size": 51
+      "pct": 62.3,
+      "sample_size": 53
     },
     "totals_last_7_days": {
-      "record": "24-27",
+      "record": "24-29",
       "wins": 24,
-      "losses": 27,
+      "losses": 29,
       "pushes": 0,
-      "pct": 47.1,
-      "sample_size": 51
+      "pct": 45.3,
+      "sample_size": 53
     }
   },
   "totals_side_split": {
     "ytd": {
       "Over": {
-        "record": "125-134",
-        "wins": 125,
-        "losses": 134,
+        "record": "131-139",
+        "wins": 131,
+        "losses": 139,
         "pushes": 0,
-        "pct": 48.3,
-        "sample_size": 259
+        "pct": 48.5,
+        "sample_size": 270
       },
       "Under": {
-        "record": "79-72",
-        "wins": 79,
-        "losses": 72,
+        "record": "80-74",
+        "wins": 80,
+        "losses": 74,
         "pushes": 0,
-        "pct": 52.3,
-        "sample_size": 151
+        "pct": 51.9,
+        "sample_size": 154
       }
     },
     "last_7_days": {
       "Over": {
-        "record": "16-18",
-        "wins": 16,
-        "losses": 18,
+        "record": "15-19",
+        "wins": 15,
+        "losses": 19,
         "pushes": 0,
-        "pct": 47.1,
+        "pct": 44.1,
         "sample_size": 34
       },
       "Under": {
-        "record": "8-9",
-        "wins": 8,
-        "losses": 9,
+        "record": "9-10",
+        "wins": 9,
+        "losses": 10,
         "pushes": 0,
-        "pct": 47.1,
-        "sample_size": 17
+        "pct": 47.4,
+        "sample_size": 19
       }
     }
   },
   "totals_line_buckets_ytd": [
     {
-      "record": "50-42",
-      "wins": 50,
-      "losses": 42,
+      "record": "52-45",
+      "wins": 52,
+      "losses": 45,
       "pushes": 0,
-      "pct": 54.3,
-      "sample_size": 92,
+      "pct": 53.6,
+      "sample_size": 97,
       "bucket": "<220"
     },
     {
-      "record": "91-97",
-      "wins": 91,
-      "losses": 97,
+      "record": "95-100",
+      "wins": 95,
+      "losses": 100,
       "pushes": 0,
-      "pct": 48.4,
-      "sample_size": 188,
+      "pct": 48.7,
+      "sample_size": 195,
       "bucket": "220-229.5"
     },
     {
-      "record": "61-60",
-      "wins": 61,
-      "losses": 60,
+      "record": "62-61",
+      "wins": 62,
+      "losses": 61,
       "pushes": 0,
       "pct": 50.4,
-      "sample_size": 121,
+      "sample_size": 123,
       "bucket": "230-239.5"
     },
     {
@@ -113,9 +113,9 @@
     }
   ],
   "totals_projection_direction_contradictions_ytd": {
-    "count": 10,
-    "sample_size": 36,
-    "pct": 27.8
+    "count": 13,
+    "sample_size": 50,
+    "pct": 26.0
   },
   "daily_trend_last_14_days": [
     {
@@ -364,6 +364,25 @@
         "pct": 33.3,
         "sample_size": 3
       }
+    },
+    {
+      "date": "2026-12-23",
+      "moneyline": {
+        "record": "9-5",
+        "wins": 9,
+        "losses": 5,
+        "pushes": 0,
+        "pct": 64.3,
+        "sample_size": 14
+      },
+      "totals": {
+        "record": "7-7",
+        "wins": 7,
+        "losses": 7,
+        "pushes": 0,
+        "pct": 50.0,
+        "sample_size": 14
+      }
     }
   ],
   "notes": [
@@ -372,7 +391,7 @@
     "Very high totals (240+) are underperforming; keep conservative bias unless projection shows clear separation."
   ],
   "coverage": {
-    "history_rows": 438,
-    "matched_result_rows": 410
+    "history_rows": 453,
+    "matched_result_rows": 424
   }
 }
