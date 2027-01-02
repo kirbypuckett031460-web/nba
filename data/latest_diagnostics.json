@@ -1,50 +1,50 @@
 {
-  "generated_at": "2027-01-01T21:34:32.861879Z",
-  "as_of_date_et": "2027-01-01",
+  "generated_at": "2027-01-02T14:05:40.953496Z",
+  "as_of_date_et": "2027-01-02",
   "season": "2026-27",
   "records": {
     "moneyline_ytd": {
-      "record": "277-196",
-      "wins": 277,
-      "losses": 196,
+      "record": "281-197",
+      "wins": 281,
+      "losses": 197,
       "pushes": 0,
-      "pct": 58.6,
-      "sample_size": 473
+      "pct": 58.8,
+      "sample_size": 478
     },
     "totals_ytd": {
-      "record": "231-242",
-      "wins": 231,
-      "losses": 242,
+      "record": "234-244",
+      "wins": 234,
+      "losses": 244,
       "pushes": 0,
-      "pct": 48.8,
-      "sample_size": 473
+      "pct": 49.0,
+      "sample_size": 478
     },
     "moneyline_last_7_days": {
-      "record": "35-14",
-      "wins": 35,
-      "losses": 14,
+      "record": "36-13",
+      "wins": 36,
+      "losses": 13,
       "pushes": 0,
-      "pct": 71.4,
+      "pct": 73.5,
       "sample_size": 49
     },
     "totals_last_7_days": {
-      "record": "20-29",
-      "wins": 20,
-      "losses": 29,
+      "record": "22-27",
+      "wins": 22,
+      "losses": 27,
       "pushes": 0,
-      "pct": 40.8,
+      "pct": 44.9,
       "sample_size": 49
     }
   },
   "totals_side_split": {
     "ytd": {
       "Over": {
-        "record": "145-160",
-        "wins": 145,
-        "losses": 160,
+        "record": "148-162",
+        "wins": 148,
+        "losses": 162,
         "pushes": 0,
-        "pct": 47.5,
-        "sample_size": 305
+        "pct": 47.7,
+        "sample_size": 310
       },
       "Under": {
         "record": "86-82",
@@ -57,11 +57,11 @@
     },
     "last_7_days": {
       "Over": {
-        "record": "14-21",
-        "wins": 14,
-        "losses": 21,
+        "record": "16-19",
+        "wins": 16,
+        "losses": 19,
         "pushes": 0,
-        "pct": 40.0,
+        "pct": 45.7,
         "sample_size": 35
       },
       "Under": {
@@ -76,21 +76,21 @@
   },
   "totals_line_buckets_ytd": [
     {
-      "record": "61-54",
-      "wins": 61,
-      "losses": 54,
+      "record": "63-55",
+      "wins": 63,
+      "losses": 55,
       "pushes": 0,
-      "pct": 53.0,
-      "sample_size": 115,
+      "pct": 53.4,
+      "sample_size": 118,
       "bucket": "<220"
     },
     {
-      "record": "104-115",
-      "wins": 104,
-      "losses": 115,
+      "record": "105-116",
+      "wins": 105,
+      "losses": 116,
       "pushes": 0,
       "pct": 47.5,
-      "sample_size": 219,
+      "sample_size": 221,
       "bucket": "220-229.5"
     },
     {
@@ -114,29 +114,10 @@
   ],
   "totals_projection_direction_contradictions_ytd": {
     "count": 28,
-    "sample_size": 99,
-    "pct": 28.3
+    "sample_size": 104,
+    "pct": 26.9
   },
   "daily_trend_last_14_days": [
-    {
-      "date": "2026-12-18",
-      "moneyline": {
-        "record": "5-6",
-        "wins": 5,
-        "losses": 6,
-        "pushes": 0,
-        "pct": 45.5,
-        "sample_size": 11
-      },
-      "totals": {
-        "record": "6-5",
-        "wins": 6,
-        "losses": 5,
-        "pushes": 0,
-        "pct": 54.5,
-        "sample_size": 11
-      }
-    },
     {
       "date": "2026-12-19",
       "moneyline": {
@@ -364,6 +345,25 @@
         "pct": 62.5,
         "sample_size": 8
       }
+    },
+    {
+      "date": "2027-01-01",
+      "moneyline": {
+        "record": "4-1",
+        "wins": 4,
+        "losses": 1,
+        "pushes": 0,
+        "pct": 80.0,
+        "sample_size": 5
+      },
+      "totals": {
+        "record": "3-2",
+        "wins": 3,
+        "losses": 2,
+        "pushes": 0,
+        "pct": 60.0,
+        "sample_size": 5
+      }
     }
   ],
   "notes": [
@@ -373,7 +373,7 @@
     "A meaningful share of totals picks oppose projection direction; review thresholding between market anchor and model projection."
   ],
   "coverage": {
-    "history_rows": 506,
-    "matched_result_rows": 473
+    "history_rows": 512,
+    "matched_result_rows": 478
   }
 }
